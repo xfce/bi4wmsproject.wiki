@@ -1,5 +1,7 @@
 Welcome to the hdmilight-v2 wiki!
 
+If you want one, please email to  xfce@sina.com or bi4wms@qq.com
+
 ![](https://i.imgur.com/e2NuzvO.jpg)
 
 ![](https://i.imgur.com/yLq4s5w.jpg)
