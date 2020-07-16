@@ -7,6 +7,9 @@ If you want one, please email to  xfce@sina.com  or   bi4wms@qq.com
 ![](https://i.imgur.com/yLq4s5w.jpg)
 
 ![](https://i.imgur.com/2TSO27H.jpg)
+
+![](https://i.imgur.com/htecLyI.jpg)
+
 3D PCBA
 ![](https://i.imgur.com/YiitLZY.jpg)
 
